@@ -1,0 +1,3 @@
+To change the speed at which the mouse moves towards the target: these values are currently hard-coded inside `Helpers/MouseHelper.cs`. Inside this class, the `Move()`-method calculates a step count for both the X and Y-axis. Play around with the `StepCount.X` and `StepCount.Y` to adjust the speed.
+
+I preferred using this aim-method over the generic mouse_event aim-snippet you can find all over the internet. The main reason is that these generic algorithms move the mouse towards the target and slow down towards the end making the aim less accurate.
