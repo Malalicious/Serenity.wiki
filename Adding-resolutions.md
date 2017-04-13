@@ -16,6 +16,8 @@ The resolution is a point containing the width and height of the resolution. For
 The field of view is the area on the screen the module will process to find the specific color. This property accepts a rectangle. A rectangle requires: the amount of pixels from the left edge of the screen, the amount of pixels from the top of the screen, the width of the box and the height of the box.
 `FieldOfView = new Rectangle(500, 100, 1000, 800)`
 
+Keep in mind that your kill messages have the same red color as the healthbar. Making the box bigger may cause the search algorithm to find wrong positions. Current field of views are optimal for the resolutions.
+
 ## Range values
 The range values define the correction made. When the search algorithm finds the color required, the mouse will be moved to the found location + the correction set in the range values. This is used to move from the outer-left corner of the healthbar towards the body of the hero itself.
 `RangeValues = new Point(20, 20)`
