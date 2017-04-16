@@ -21,6 +21,7 @@ Keep in mind that your kill messages have the same red color as the healthbar. M
 Finding Fovs can be done multiple ways. The easiest way is by simply taking a screenshot ingame and use something like paint to find the rectangle. A rectangle takes the values: X, Y, Width, Height. Below is a screenshot to demonstrate how the 1280 x 720 Fov was determined.
 
 ![](http://i67.tinypic.com/34imh47.png)
+[Click to view the image](http://i67.tinypic.com/34imh47.png)
 
 Inside the arrows are the values of the rectangle. Just compare them to the FieldOfView value of 1280x720 of the Aimbot.
 
