@@ -18,6 +18,12 @@ The field of view is the area on the screen the module will process to find the 
 
 Keep in mind that your kill messages have the same red color as the healthbar. Making the box bigger may cause the search algorithm to find wrong positions. Current field of views are optimal for the resolutions.
 
+Finding Fovs can be done multiple ways. The easiest way is by simply taking a screenshot ingame and use something like paint to find the rectangle. A rectangle takes the values: X, Y, Width, Height. Below is a screenshot to demonstrate how the 1280 x 720 Fov was determined.
+
+![](http://imgur.com/1Jf2o2z)
+
+Inside the arrows are the values of the rectangle. Just compare them to the FieldOfView value of 1280x720 of the Aimbot.
+
 ## Range values
 The range values define the correction made. When the search algorithm finds the color required, the mouse will be moved to the found location + the correction set in the range values. This is used to move from the outer-left corner of the healthbar towards the body of the hero itself.
 `RangeValues = new Point(20, 20)`
