@@ -23,7 +23,7 @@ Finding Fovs can be done multiple ways. The easiest way is by simply taking a sc
 ![](http://i67.tinypic.com/34imh47.png)
 [Click to view the image](http://i67.tinypic.com/34imh47.png)
 
-Inside the arrows are the values of the rectangle. Just compare them to the FieldOfView value of 1280x720 of the Aimbot.
+Inside the arrows are the values of the rectangle. Just compare them to the FieldOfView value of 1280x720 of the Aimbot and hopefully you'll see the pattern.
 
 ## Range values
 The range values define the correction made. When the search algorithm finds the color required, the mouse will be moved to the found location + the correction set in the range values. This is used to move from the outer-left corner of the healthbar towards the body of the hero itself.
