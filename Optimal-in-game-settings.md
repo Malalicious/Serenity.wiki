@@ -3,4 +3,4 @@ The cheat was optimized for my settings and could therefor work strangely for yo
  * In-game sensitivity: 10.00 ~ 15.00
  * DPI: 400
  * Windowed borderless
- * 1920x1080
+ * 1280*720
